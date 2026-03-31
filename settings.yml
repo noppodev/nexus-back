@@ -1,0 +1,16 @@
+use_default_settings: true
+server:
+  port: 8080
+  bind_address: "0.0.0.0"
+  secret_key: "noppo_nexus_secret_key"
+  method: "GET"
+search:
+  safe_search: 0
+  autocomplete: "google"
+  default_lang: "ja"
+  formats:
+    - html
+    - json
+formats:
+  - html
+  - json
